@@ -43,6 +43,10 @@ public class TrackedLocomotion : MonoBehaviour
     public float lateralGrip = 0.8f;         // 横滑りを打ち消す強さ(0〜1)
     public float minTractionRatio = 0.3f;    // 地面に触れている点は、静止時の荷重のこの割合までは荷重があるものとして扱う
 
+    [Header("静止保持(止まっているとき、斜面で滑らない)")]
+    public float holdSpeed = 0.5f;                       // この速さ以下で、保持を効かせる(m/s)
+    [Range(0f, 1f)] public float wreckHoldRatio = 1f;    // 残骸の保持の強さ(1で完全に止まる、下げると押されやすく、ゆっくり滑る)
+
     [Header("デバッグ")]
     public bool debugKeyboard = false;       // ONなら、WASD/Space/Rで直接操作する(テストシーン用)
     public Transform followCamera;           // debugKeyboardがONのとき、後ろから追従する
@@ -340,6 +344,18 @@ public class TrackedLocomotion : MonoBehaviour
             float vSide = Vector3.Dot(vCenter, right);
             float aSide = -vSide * lateralGrip / dt;
             if (IsWreck) aSide = Mathf.Clamp(aSide, -wreckSideDecel, wreckSideDecel);
+
+            // 静止保持: 止まる指示(入力なし/ブレーキ/残骸)で、ほぼ止まっているとき、斜面方向の重力を打ち消す
+            bool wantStop = inputBrake || IsWreck || (Mathf.Abs(inputZ) < 0.01f && Mathf.Abs(inputX) < 0.01f);
+            if (wantStop)
+            {
+                float speedNow = new Vector2(vCenter.x, vCenter.z).magnitude;
+                float hold = Mathf.Clamp01(1f - speedNow / holdSpeed);    // 動いている間は効かせない(登りながら止まるとき、減速を邪魔しない)
+                if (IsWreck) hold *= wreckHoldRatio;
+                Vector3 cancel = -Vector3.ProjectOnPlane(Physics.gravity, normals[i]);    // 斜面に沿った重力成分を、打ち消す加速度
+                aLong += Vector3.Dot(cancel, fwd) * hold;
+                aSide += Vector3.Dot(cancel, right) * hold;
+            }
 
             // この点が担当する質量(荷重の比率)
             float share = mass * loads[i] / totalLoad;
