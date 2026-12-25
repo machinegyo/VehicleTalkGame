@@ -1,4 +1,7 @@
-﻿using UnityEngine;
+﻿// [ゲーム開発 / Unity] 乗員の会話を重視したビークルゲームプロジェクト
+// Copyright machinegyo
+
+using UnityEngine;
 
 [CreateAssetMenu(fileName = "ProjectileData", menuName = "TankGame/ProjectileData")]
 public class ProjectileData : ScriptableObject

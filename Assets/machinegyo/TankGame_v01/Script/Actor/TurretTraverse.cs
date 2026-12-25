@@ -1,4 +1,7 @@
-﻿using UnityEngine;
+﻿// [ゲーム開発 / Unity] 乗員の会話を重視したビークルゲームプロジェクト
+// Copyright machinegyo
+
+using UnityEngine;
 
 // 左右に旋回する機構。誰が操作しているかは知らず、指示されたとおりに動く
 // 砲塔は車体とは別の Rigidbody にして、ジョイントの駆動で回す(Transform は直接書き換えない)

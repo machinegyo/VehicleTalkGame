@@ -1,4 +1,7 @@
-﻿using UnityEngine;
+﻿// [ゲーム開発 / Unity] 乗員の会話を重視したビークルゲームプロジェクト
+// Copyright machinegyo
+
+using UnityEngine;
 /*
  * GameManagerはDontDestroyOnLoadで永続化されているため、Gameシーン上には実体として置かれていないことが多いはずです。
  * この場合、Editor上でInspectorのOn Triggered()に直接GameManagerをドラッグしようとしても、

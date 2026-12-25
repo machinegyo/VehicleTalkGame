@@ -1,4 +1,7 @@
-﻿using UnityEngine;
+﻿// [ゲーム開発 / Unity] 乗員の会話を重視したビークルゲームプロジェクト
+// Copyright machinegyo
+
+using UnityEngine;
 
 // 砲塔・砲の、駆動と拘束(N・m、度)。角度は常に駆動系で拘束され、上限を超える衝撃でだけ滑る
 [System.Serializable]

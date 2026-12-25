@@ -1,4 +1,7 @@
-﻿using System;
+﻿// [ゲーム開発 / Unity] 乗員の会話を重視したビークルゲームプロジェクト
+// Copyright machinegyo
+
+using System;
 using UnityEngine;
 
 // 弾道の計算(空気抵抗なしの放物線)。特定の操作主体や車両に依存しない

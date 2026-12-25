@@ -1,4 +1,7 @@
-﻿using UnityEngine;
+﻿// [ゲーム開発 / Unity] 乗員の会話を重視したビークルゲームプロジェクト
+// Copyright machinegyo
+
+using UnityEngine;
 
 // 弾を受ける側の窓口。弾は、相手の具体的なクラスを知らずに、これだけを使う
 public interface IHittable

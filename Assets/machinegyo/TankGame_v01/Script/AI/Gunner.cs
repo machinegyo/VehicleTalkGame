@@ -1,4 +1,7 @@
-﻿using UnityEngine;
+﻿// [ゲーム開発 / Unity] 乗員の会話を重視したビークルゲームプロジェクト
+// Copyright machinegyo
+
+using UnityEngine;
 
 // 砲手への指示の種類。指示待ち: 車長の割り当てに従う / 自由判断: 砲手が自分の観測から決める / 保留: 撃たない
 public enum GunnerOrder { SensorHeadAssigned, SelfDecide, Hold }

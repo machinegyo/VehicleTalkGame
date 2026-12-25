@@ -1,4 +1,7 @@
-﻿using UnityEngine;
+﻿// [ゲーム開発 / Unity] 乗員の会話を重視したビークルゲームプロジェクト
+// Copyright machinegyo
+
+using UnityEngine;
 
 // 発射を行いたいタイミングで Fire() メソッドを呼び出し、装填中でなければ発射
 public class ProjectileLauncher

@@ -1,3 +1,6 @@
+// [ゲーム開発 / Unity] 乗員の会話を重視したビークルゲームプロジェクト
+// Copyright machinegyo
+
 using UnityEngine;
 
 // 発射直後の弾が、撃った本人の車両に当たらないようにする。

@@ -1,3 +1,6 @@
+// [ゲーム開発 / Unity] 乗員の会話を重視したビークルゲームプロジェクト
+// Copyright machinegyo
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;

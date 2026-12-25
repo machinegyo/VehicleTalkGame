@@ -1,4 +1,7 @@
-﻿using UnityEngine;
+﻿// [ゲーム開発 / Unity] 乗員の会話を重視したビークルゲームプロジェクト
+// Copyright machinegyo
+
+using UnityEngine;
 using UnityEngine.AI;
 
 // NavMeshで経路を1回引き、先読み点(pure pursuit)を目指して走るための入力(旋回x、前後z)を出す。

@@ -1,4 +1,7 @@
-﻿using System;
+﻿// [ゲーム開発 / Unity] 乗員の会話を重視したビークルゲームプロジェクト
+// Copyright machinegyo
+
+using System;
 using UnityEngine;
 
 /// <summary>発砲の事実。武器ごとの見た目は、データ(.asset)側のプレハブと大きさを渡して決める。</summary>

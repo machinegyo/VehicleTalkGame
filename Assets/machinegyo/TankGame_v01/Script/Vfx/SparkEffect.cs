@@ -1,4 +1,7 @@
-﻿using UnityEngine;
+﻿// [ゲーム開発 / Unity] 乗員の会話を重視したビークルゲームプロジェクト
+// Copyright machinegyo
+
+using UnityEngine;
 
 /// <summary>
 /// 火花のプレハブの、ルートに付ける。SparkModel の結果を受け取って、火花の粒を1回分だけ発生させる。

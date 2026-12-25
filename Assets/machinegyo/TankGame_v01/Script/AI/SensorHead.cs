@@ -1,4 +1,7 @@
-﻿using UnityEngine;
+﻿// [ゲーム開発 / Unity] 乗員の会話を重視したビークルゲームプロジェクト
+// Copyright machinegyo
+
+using UnityEngine;
 
 // 車長の頭。砲塔とは独立して、見る向き（水平）を変える。VisionSensorのeyeに設定して使う。
 public class SensorHead : MonoBehaviour

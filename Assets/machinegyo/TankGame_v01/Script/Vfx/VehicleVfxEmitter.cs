@@ -1,4 +1,7 @@
-﻿using UnityEngine;
+﻿// [ゲーム開発 / Unity] 乗員の会話を重視したビークルゲームプロジェクト
+// Copyright machinegyo
+
+using UnityEngine;
 
 /// <summary>
 /// 車両1両ぶんの演出係。VfxHub を使って、発砲・排煙・砂煙・被弾・撃破を出す。

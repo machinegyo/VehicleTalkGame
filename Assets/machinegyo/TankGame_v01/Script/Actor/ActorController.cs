@@ -1,4 +1,7 @@
-﻿using System;
+﻿// [ゲーム開発 / Unity] 乗員の会話を重視したビークルゲームプロジェクト
+// Copyright machinegyo
+
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.AI;
