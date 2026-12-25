@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3bc595ca24a8e814abde231bcf1bb303, type: 3}
+  m_Name: Tiger
+  m_EditorClassIdentifier: Assembly-CSharp::VehicleData
+  maxSpeedKmh: 45
+  acceleration: 7
+  deceleration: 14
+  brakeDeceleration: 30
+  maxClimbAngle: 35
+  minSpeedMultiplier: 0.05
+  slopeSpeedBoost: 0.5
+  maxTurnSpeed: 30
+  speedTurndecelerationRate: 0.7
+  mass: 57000
+  hitPoint: 100
+  armorThicknessMm: 100
+  turretMass: 8500
+  gunMass: 2000
+  massReference: {fileID: 0}
+  hullInertiaSize: {x: 0, y: 0, z: 0}
+  turretInertiaSize: {x: 0, y: 0, z: 0}
+  gunInertiaSize: {x: 0, y: 0, z: 0}
+  turretCenterOfMass: {x: 0, y: 0, z: 0}
+  gunCenterOfMass: {x: 0, y: 0, z: 0}
+  turretTraverseSpeed: 6
+  gunElevationSpeed: 4
+  turretDrive:
+    driveTorque: 18639
+    holdTorque: 133490
+    backlash: 0.2
+    slipAngle: 2
+    slipDamping: 0
+  gunDrive:
+    driveTorque: 1885
+    holdTorque: 20254
+    backlash: 0.2
+    slipAngle: 2
+    slipDamping: 0
+  turretRingRadius: 1.85
+  gunLength: 4.93
+  spinUpTime: 1.5
+  shockAngularAccel: 5
+  shockG: 0.27
+  sphearCastRadius: 0.2
+  huggingRotateSpeed: 0.1
+  hoverHeight: 0.1
+  groundCheckOffset: 2
+  groundCheckDistance: 10
+  weapons:
+  - {fileID: 11400000, guid: f0af1c53d9c8a194f8b5743ac03e2a8d, type: 2}

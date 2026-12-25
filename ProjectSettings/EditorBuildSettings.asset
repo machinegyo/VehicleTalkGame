@@ -5,9 +5,36 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/machinegyo/TankGame_v01/Scene/Title.unity
+    guid: e1650e963090a0749b598d432bb327f5
+  - enabled: 1
+    path: Assets/machinegyo/TankGame_v01/Scene/MissionSelect.unity
+    guid: d93f0ca01b2cf2c49b48a90d20ab4a37
+  - enabled: 1
+    path: Assets/machinegyo/TankGame_v01/Scene/Briefing.unity
+    guid: cceacee9b12165842b4bf5b9ba3b8293
+  - enabled: 1
+    path: Assets/machinegyo/TankGame_v01/Scene/Briefing_002.unity
+    guid: 29036e2ec5f4b404ea2891d1aebf77c7
+  - enabled: 1
+    path: Assets/machinegyo/TankGame_v01/Scene/Game.unity
+    guid: 233c50fd9841ff345802b92902cbe57d
+  - enabled: 1
+    path: Assets/machinegyo/TankGame_v01/Scene/Briefing_001.unity
+    guid: bf09b90a745a6fd4888775b516bce9c1
+  - enabled: 1
+    path: Assets/machinegyo/TankGame_v01/Scene/Mission_001.unity
+    guid: fd1b896163e79114fbdd10ff988b4ce6
+  - enabled: 1
+    path: Assets/machinegyo/TankGame_v01/Scene/Mission_002.unity
+    guid: 8f65702c08a40de4babbff8a10a1c915
+  - enabled: 1
+    path: Assets/machinegyo/TankGame_v01/Scene/Result.unity
+    guid: 1d3a0db02aaa5254b8f6ba54d941e5b4
   m_configObjects:
-    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 4b4c70c60e61cdf41b443a06537d73a4, type: 3}
   m_UseUCBPForAssetBundles: 0

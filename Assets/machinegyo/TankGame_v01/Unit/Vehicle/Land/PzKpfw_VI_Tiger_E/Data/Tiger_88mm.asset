@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 560102752539492479c9b2ce0d6a038b, type: 3}
+  m_Name: Tiger_88mm
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  weaponName: Tiger_88mm
+  reloadTime: 7.4
+  compatibleProjectiles:
+  - {fileID: 11400000, guid: 8bf621fe41d118a4b8ee72b1c3dfe6f6, type: 2}
+  defaultProjectileIndex: 0
+  muzzleFlashPrefab: {fileID: 6758346170295956713, guid: 9601acdeb6094fe4a941c83eba607282, type: 3}
+  muzzleEffectScale: 1
+  recoilMomentumFactor: 1.35
+  recoilMass: 788
+  recoilStroke: 0.6
+  recoilReturnTime: 0.6
+  propellantMass: 2.55
+  gasVelocityRatio: 2
+  muzzleBrakeEfficiency: 0.1
